@@ -9,7 +9,12 @@ Le présent travail consiste à mettre en oeuvre une intégration continue (CI) 
 ### Tarvis-ci
 * Dans le site https://travis-ci.org/ connecter avec le compte Github, Travis-ci affiche la liste des répertoires liés à mon répertoire personnel GitHub,
 * sélectionner (Activer) le répertoire correspond a mon projet, et dans la partie de configuration activer les option _Build Pushed Braches_ et _Build Pushed Pull Requests_
-* dans le fichier .travis.yml ajouter la configuration nécessaire à savoir le langage pour la compilation, la version, les scriptes a exécuter, les différents condition, les branches utilisé ...etc. 
+* dans le fichier .travis.yml ajouter la configuration nécessaire à savoir le langage pour la compilation, la version, les scriptes a exécuter, les différents condition, les branches utilisé ...etc.
+### Heroku 
+* Dans le site https://www.heroku.com/, créer une nouvelle application et choisir GitHub comme source de déploiement
+* Chercher le répertoire correspond a mon projet sur github.  
+
+ 
  
     
    
