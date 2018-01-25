@@ -14,7 +14,7 @@ Le présent travail consiste à mettre en oeuvre une intégration continue (CI) 
 * Dans le site https://www.heroku.com/, créer une nouvelle application et choisir GitHub comme source de déploiement
 * Chercher le répertoire correspond a mon projet sur github.  
 
-![Image Pipline](https://github.com/salim78/salimAl/blob/master/images/aa.odg)
+![Image Pipline](https://github.com/salim78/test1/blob/master/image/aa.bmp)
 
  
  
