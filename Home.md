@@ -12,6 +12,17 @@ Le présent travail consiste à mettre en oeuvre une intégration continue (CI) 
 * sélectionner (Activer) le répertoire correspond a mon projet, et dans la partie de configuration activer les option _Build Pushed Braches_ et _Build Pushed Pull Requests_
 * dans le fichier .travis.yml ajouter la configuration nécessaire à savoir le langage pour la compilation, la version, les scriptes a exécuter, les différents condition, les branches utilisé ...etc.
 
+language: java
+script:
+ - mvn compile
+ - mvn test
+ - mvn package
+ - mvn verify
+
+branches:
+  only:
+    - master
+
 
 ### Heroku 
 ***
