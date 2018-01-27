@@ -4,34 +4,34 @@ Le présent travail consiste à mettre en oeuvre une intégration continue (CI) 
 ### **Démarche:**
 L'intégration continue objet de ce travail, sera une pipeline qui assure les principales étapes : compiler--> Tester --> Package --> Vérifier --> déployer, les premiers étapes sont assurés par le Travis-CI, alors que le dernier étape est assuré par le Heroku.
 
+Comme cité-supra, le travail est effectué autour des trois outils Github, Tarvis-ci et Heroku : 
 ### GitHub
 ***
 * Pousser le projet dans github.
 * Création d'un fichier .travis.yml dans la racine de mon projet, qui sera utilisé comme un fichier de configuration par Travis-ci.
 ### Tarvis-ci
 ***
-* Dans le site https://travis-ci.org/ connecter avec le compte Github, Travis-ci affiche la liste des répertoires liés à mon répertoire personnel GitHub,
-* sélectionner (Activer) le répertoire correspond a mon projet, et dans la partie de configuration activer les option _Build Pushed Braches_ et _Build Pushed Pull Requests_
-* dans le fichier .travis.yml ajouter la configuration nécessaire à savoir le langage pour la compilation, la version, les scriptes a exécuter, les différents condition, les branches utilisé ...etc.
+_Travis CI est un logiciel libre d'intégration continue. Il fournit un service en ligne utilisé pour compiler, tester et déployer le code source des logiciels développés, notamment en lien avec le service d'hébergement du code source GitHub. Le logiciel est publié sous licence MIT. Sa configuration s'effectue en YAML._  wikipédia
+* Connexion au site https://travis-ci.org/ on utilisant le compte Github.
+* Choix de mon répertoire Github liés à mon projet.
+* Activation des deux options _Build Pushed Braches_ et _Build Pushed Pull Requests_ 
+* Configuration du Tarvis-ci au travers le fichier .travis.yml.
 
-language: java
-script:
- - mvn compile
- - mvn test
- - mvn package
- - mvn verify
-
-branches:
-  only:
-    - master
-
+***
+![Fichier Travis-ci.yml](https://github.com/salim78/salimAl/blob/master/images/yml.png)
+***
+Dans ce fichier de configuration j'ai spécifier que le déploiement se fait uniquement si le push est fait sur la branche master ou bien après un merge sur le branche matser.
 
 ### Heroku 
 ***
-* Dans le site https://www.heroku.com/, créer une nouvelle application.
-* Huroku offre trois méthodes de déploiement _HerokuGit, GitHub , Dropbox_, dans ce cas j'ai utilisé _GitHub _.
-* Huroku offre la possibilité d'un déploiement automatique, j'ai opté pour un déploiement automatique.
-* Il propose aussi l'option _"Wait for CI to passe befor deply"_, cette option oblige Huroku de ne pas procéder au déploiement jusqu'a ce que Tarvis-ci termine avec succées les différents étapes _"Build, Test, Package, Verify"_.
+
+* Dans le site https://www.heroku.com/, création d'un nouveau compte.
+* Installation du Heroku selon la plateforme (j'ai utiliser la plateforme Windows)
+* Connexion au serveur on utilisant l'adresse Email et le mot de passe (un compte Heroku crée dans l'étape 1).
+* Création d'une application Heroku qui va recevoir notre code source.
+### quelques configuration dans Heroku:
+* Huroku offre la possibilité d'un déploiement automatique.
+* Il propose aussi l'option _"Wait for CI to passe befor deply"_, cette option oblige Huroku de ne pas procéder au déploiement jusqu’à ce que Tarvis-ci termine avec succées les différents étapes _"Build, Test, Package, Verify"_.
 ![Image Pipline](https://github.com/salim78/test1/blob/master/image/aa1.bmp)
    ### Pipeline Continuous Intergation
 
